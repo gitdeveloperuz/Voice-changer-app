@@ -1,0 +1,7 @@
+{
+  "name": "Voice changer and recorder",
+  "description": "An app with a liquid glass interface that uses AI to change your text into various voices. Type or record a message, select a voice, and hear it spoken aloud.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
